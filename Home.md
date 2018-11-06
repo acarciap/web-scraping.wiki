@@ -24,4 +24,11 @@ Los objetos definidos para própisotos de la entrega solo se disponen en código
 
 El resultado final de la ejección del módulo main, es un archivo separado por comas (myData.csv), en el directorio especifcado: ./dm/csv.
 
-Información en relación a la dispoción de archivos en Fuente y Documentación en general, por favor consultar README.md
+Información en relación a la dispoción de archivos en Fuente y Documentación en general, por favor consultar **README.md**.
+
+## Otras Consideraciones:
+El site anfitrión establece como política de uso, considerar un delay de 10 segundos entre accesos al site. Así que éste valor es utilizado para inicializar el default del tiempo de espera considerado en nuestra implementación del control de throlling.
+
+A diferencia de otras implementaciones, no se controla el throlling versus el último acceso a la url que se intenta descargar, sino versus el último request realizado contra el site general de la que la página en cuestión forma parte.
+
+Finalmente, no todos los paises publican Salario Medio, por lo que el usuario del dataset debe tomar en cuenta la presencia de valores perdidos al manejar esta variable.
