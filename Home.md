@@ -3,7 +3,10 @@ Dataset construido a partir de información publicada en [https://datosmacro.exp
 
 ## Contexto: 
 Web Scraping - Práctica #1, 
-Asignatura Tipología y Ciclo de Vida de los Datos, correspondiente al Máster de Ciencia de Datos, de la Unisersitat Oberta de Catalunya.
+
+Asignatura Tipología y Ciclo de Vida de los Datos, 
+Máster de Ciencia de Datos, 
+Unisersitat Oberta de Catalunya.
 
 ## Autor: 
 Antonio Carcia
