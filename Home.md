@@ -24,4 +24,4 @@ Los objetos definidos para própisotos de la entrega solo se disponen en código
 
 El resultado final de la ejección del módulo main, es un archivo separado por comas (myData.csv), en el directorio especifcado: ./dm/csv.
 
-Información en relación a la dispoción de archivos en Fuente y Documentación en general, por favor consultar README.txt
+Información en relación a la dispoción de archivos en Fuente y Documentación en general, por favor consultar README.md
